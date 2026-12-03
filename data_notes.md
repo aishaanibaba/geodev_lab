@@ -9,8 +9,8 @@
 - Format: Shapefile / GeoPackage
 - Description: Defines the geographical extent of the study area.
 - Purpose: Used to clip other datasets to Mushin LGA.
-- Source: [Insert source link]
-- Original CRS: [Insert CRS]
+- Source: https://www.openstreetmap.org/
+- Original CRS: WGS 84 – EPSG:4326
 
 ## 2. Digital Elevation Model (DEM)
 
@@ -19,9 +19,9 @@
 - Format: GeoTIFF
 - Description: Represents the elevation of the Earth's surface.
 - Purpose: Used to derive elevation and slope for flood susceptibility modelling.
-- Source: [Insert source link]
-- Original CRS: [Insert CRS]
-- Resolution: [Insert raster resolution]
+- Source: https://opentopography.org/
+- Original CRS: WGS 84 – EPSG:4326
+- Resolution: 30 meter resolution
 
 ## 3. Waterways
 
@@ -31,8 +31,8 @@
 - Format: Shapefile / GeoPackage
 - Description: Represents mapped waterway features.
 - Purpose: Used to assess the proximity of locations to waterways.
-- Source: [Insert source link]
-- Original CRS: [Insert CRS]
+- Source: (https://www.openstreetmap.org/)
+- Original CRS: WGS 84 – EPSG:4326
 
 ## 4. Building Footprints
 
@@ -42,8 +42,8 @@
 - Format: Shapefile / GeoPackage
 - Description: Represents the spatial footprints of buildings.
 - Purpose: Used to examine building exposure to different flood susceptibility zones.
-- Source: [Insert source link]
-- Original CRS: [Insert CRS]
+- Source: (https://www.openstreetmap.org/)
+- Original CRS: WGS 84 – EPSG:4326
 
 ## Data Inspection
 
